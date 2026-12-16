@@ -1,6 +1,6 @@
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wmsalves/wmsalves/main/images/cards/header-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/wmsalves/wmsalves/main/images/cards/header-light.svg"><img src="https://raw.githubusercontent.com/wmsalves/wmsalves/main/images/cards/header-dark.svg" alt="INFINITY, Java back-end developer in Belo Horizonte, Brazil" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wmsalves/wmsalves/main/images/cards/header-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/wmsalves/wmsalves/main/images/cards/header-light.svg"><img src="https://raw.githubusercontent.com/wmsalves/wmsalves/main/images/cards/header-dark.svg" alt="Infinity, Java back-end developer in Belo Horizonte, Brazil" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wmsalves/wmsalves/main/images/cards/about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/wmsalves/wmsalves/main/images/cards/about-light.svg"><img src="https://raw.githubusercontent.com/wmsalves/wmsalves/main/images/cards/about-dark.svg" alt="About: Java back-end at FENCOM with REST APIs, integrations and RabbitMQ; React with Node.js and TypeScript; previously mining and mobility software; PUC Minas" width="100%"></picture>
 

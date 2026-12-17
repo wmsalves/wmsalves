@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 630 380" width="630" height="380" role="img" aria-label="GitHub stats: 303 contributions, 50 repositories, 66 stars, 28 followers" xmlns:c2pa="http://c2pa.org/manifest">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 630 380" width="630" height="380" role="img" aria-label="GitHub stats: 303 contributions, 50 repositories, 66 stars, 28 followers">
 <style>
 text{font-family:'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace}
 .a{animation:pop 12s cubic-bezier(.2,.8,.2,1) infinite both;transform-box:fill-box;transform-origin:center}
@@ -12,53 +12,53 @@ text{font-family:'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mo
 
 @media (prefers-reduced-motion: reduce){.a,.f,.fl,.dr,.sw{animation:none!important;opacity:1!important}}
 </style>
-<rect x="1" y="1" width="628" height="378" rx="18" fill="#140A0B" stroke="#2E1A1C" stroke-width="2"/>
-<rect x="34" y="40" width="12" height="12" rx="2" fill="#FF5A5E"/>
-<text x="56" y="52" font-size="19" font-weight="700" fill="#FBF3EC">stats</text>
-<text x="128.0" y="52" font-size="14" fill="#A98F8B">git shortlog -sn</text>
-<rect class="dr" x="72.2" y="283" width="64" height="13" rx="2.5" fill="#5A0D12" style="animation-delay:0.20s"/>
-<rect class="dr" x="72.2" y="266" width="64" height="13" rx="2.5" fill="#5A0D12" style="animation-delay:0.25s"/>
-<rect class="dr" x="72.2" y="249" width="64" height="13" rx="2.5" fill="#5A0D12" style="animation-delay:0.30s"/>
-<rect class="dr" x="72.2" y="232" width="64" height="13" rx="2.5" fill="#9A1218" style="animation-delay:0.35s"/>
-<rect class="dr" x="72.2" y="215" width="64" height="13" rx="2.5" fill="#9A1218" style="animation-delay:0.40s"/>
-<rect class="dr" x="72.2" y="198" width="64" height="13" rx="2.5" fill="#E1141A" style="animation-delay:0.45s"/>
-<rect class="dr" x="72.2" y="181" width="64" height="13" rx="2.5" fill="#E1141A" style="animation-delay:0.50s"/>
-<rect class="dr" x="72.2" y="164" width="64" height="13" rx="2.5" fill="#E1141A" style="animation-delay:0.55s"/>
-<rect class="dr" x="72.2" y="147" width="64" height="13" rx="2.5" fill="#FF5A5E" style="animation-delay:0.60s"/>
-<rect class="dr" x="72.2" y="130" width="64" height="13" rx="2.5" fill="#FF5A5E" style="animation-delay:0.65s"/>
-<text class="f" x="104.2" y="118" font-size="24" font-weight="800" text-anchor="middle" fill="#FBF3EC" style="animation-delay:0.90s">303</text>
-<text x="104.2" y="330" font-size="14" font-weight="700" text-anchor="middle" fill="#FBF3EC">contributions</text>
-<text x="104.2" y="350" font-size="12" text-anchor="middle" fill="#A98F8B">last year</text>
-<rect class="dr" x="212.8" y="283" width="64" height="13" rx="2.5" fill="#5A0D12" style="animation-delay:0.45s"/>
-<rect class="dr" x="212.8" y="266" width="64" height="13" rx="2.5" fill="#5A0D12" style="animation-delay:0.50s"/>
-<rect class="dr" x="212.8" y="249" width="64" height="13" rx="2.5" fill="#9A1218" style="animation-delay:0.55s"/>
-<rect class="dr" x="212.8" y="232" width="64" height="13" rx="2.5" fill="#9A1218" style="animation-delay:0.60s"/>
-<rect class="dr" x="212.8" y="215" width="64" height="13" rx="2.5" fill="#E1141A" style="animation-delay:0.65s"/>
-<rect class="dr" x="212.8" y="198" width="64" height="13" rx="2.5" fill="#E1141A" style="animation-delay:0.70s"/>
-<rect class="dr" x="212.8" y="181" width="64" height="13" rx="2.5" fill="#FF5A5E" style="animation-delay:0.75s"/>
-<rect class="dr" x="212.8" y="164" width="64" height="13" rx="2.5" fill="#FF5A5E" style="animation-delay:0.80s"/>
-<text class="f" x="244.8" y="152" font-size="24" font-weight="800" text-anchor="middle" fill="#FBF3EC" style="animation-delay:1.05s">50</text>
-<text x="244.8" y="330" font-size="14" font-weight="700" text-anchor="middle" fill="#FBF3EC">repositories</text>
-<text x="244.8" y="350" font-size="12" text-anchor="middle" fill="#A98F8B">public</text>
-<rect class="dr" x="353.2" y="283" width="64" height="13" rx="2.5" fill="#5A0D12" style="animation-delay:0.70s"/>
-<rect class="dr" x="353.2" y="266" width="64" height="13" rx="2.5" fill="#5A0D12" style="animation-delay:0.75s"/>
-<rect class="dr" x="353.2" y="249" width="64" height="13" rx="2.5" fill="#9A1218" style="animation-delay:0.80s"/>
-<rect class="dr" x="353.2" y="232" width="64" height="13" rx="2.5" fill="#9A1218" style="animation-delay:0.85s"/>
-<rect class="dr" x="353.2" y="215" width="64" height="13" rx="2.5" fill="#E1141A" style="animation-delay:0.90s"/>
-<rect class="dr" x="353.2" y="198" width="64" height="13" rx="2.5" fill="#E1141A" style="animation-delay:0.95s"/>
-<rect class="dr" x="353.2" y="181" width="64" height="13" rx="2.5" fill="#FF5A5E" style="animation-delay:1.00s"/>
-<rect class="dr" x="353.2" y="164" width="64" height="13" rx="2.5" fill="#FF5A5E" style="animation-delay:1.05s"/>
-<text class="f" x="385.2" y="152" font-size="24" font-weight="800" text-anchor="middle" fill="#FBF3EC" style="animation-delay:1.30s">66</text>
-<text x="385.2" y="330" font-size="14" font-weight="700" text-anchor="middle" fill="#FBF3EC">stars</text>
-<text x="385.2" y="350" font-size="12" text-anchor="middle" fill="#A98F8B">on my repos</text>
-<rect class="dr" x="493.8" y="283" width="64" height="13" rx="2.5" fill="#5A0D12" style="animation-delay:0.95s"/>
-<rect class="dr" x="493.8" y="266" width="64" height="13" rx="2.5" fill="#5A0D12" style="animation-delay:1.00s"/>
-<rect class="dr" x="493.8" y="249" width="64" height="13" rx="2.5" fill="#9A1218" style="animation-delay:1.05s"/>
-<rect class="dr" x="493.8" y="232" width="64" height="13" rx="2.5" fill="#9A1218" style="animation-delay:1.10s"/>
-<rect class="dr" x="493.8" y="215" width="64" height="13" rx="2.5" fill="#E1141A" style="animation-delay:1.15s"/>
-<rect class="dr" x="493.8" y="198" width="64" height="13" rx="2.5" fill="#E1141A" style="animation-delay:1.20s"/>
-<rect class="dr" x="493.8" y="181" width="64" height="13" rx="2.5" fill="#FF5A5E" style="animation-delay:1.25s"/>
-<text class="f" x="525.8" y="169" font-size="24" font-weight="800" text-anchor="middle" fill="#FBF3EC" style="animation-delay:1.50s">28</text>
-<text x="525.8" y="330" font-size="14" font-weight="700" text-anchor="middle" fill="#FBF3EC">followers</text>
-<text x="525.8" y="350" font-size="12" text-anchor="middle" fill="#A98F8B">on GitHub</text>
-<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo5ZmRhMWVkNS1hYzc1LTRlNjEtOGUxNC0yNzdkOGEwNjUzYjYAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaFRm5Be9UqjbJRo5w82su48AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo0YTlmOGEwYi00Y2MxLTRiZWItODllMC0wYWNmZTgxMzk2MjlscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNow7ifqmAE8p8/mG8qWIgg3AAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg6qGapNLfu/UeKgPJUCnmFt80wyEwGkhyYWX/f1X0tdKkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaK4tYu4wMETMRhHeiyfFSpcAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIGBi7DH/KfLeSVWda6s/tes9OIr1vBKjOKXxtKFwEbX3ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GRqhZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjlmZGExZWQ1LWFjNzUtNGU2MS04ZTE0LTI3N2Q4YTA2NTNiNi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjk2ZGM1OGRkLTM1MjktNDRjZS04ZDYzLWU3M2JhY2ZjOTZmNHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDqoZqk0t+79R4qA8lQKeYW3zTDITAaSHJhZf9/VfS10qJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggOXiB+NUhdwQf3otCmBWiS2/NqYNdUKNdw7LpYOTEQXGiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggS1XL4QNPYCBzQWJN1vNvwelEwDXJuuNWiYz2BCbG4HF0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQEI0aZJTOXfiilphPn/3pjbeHHx9BXuIWmq272np7bB6ez321gIDgVBjgayjyGHR6OYAa8eo6Lgpu2zCe99HaIg=</c2pa:manifest></metadata></svg>
+<rect x="1" y="1" width="628" height="378" rx="18" fill="#110B1A" stroke="#2A1F3D" stroke-width="2"/>
+<rect x="34" y="40" width="12" height="12" rx="2" fill="#A78BFA"/>
+<text x="56" y="52" font-size="19" font-weight="700" fill="#F4EFFB">stats</text>
+<text x="128.0" y="52" font-size="14" fill="#A497B8">git shortlog -sn</text>
+<rect class="dr" x="72.2" y="283" width="64" height="13" rx="2.5" fill="#3B1F6E" style="animation-delay:0.20s"/>
+<rect class="dr" x="72.2" y="266" width="64" height="13" rx="2.5" fill="#3B1F6E" style="animation-delay:0.25s"/>
+<rect class="dr" x="72.2" y="249" width="64" height="13" rx="2.5" fill="#3B1F6E" style="animation-delay:0.30s"/>
+<rect class="dr" x="72.2" y="232" width="64" height="13" rx="2.5" fill="#5B2EB0" style="animation-delay:0.35s"/>
+<rect class="dr" x="72.2" y="215" width="64" height="13" rx="2.5" fill="#5B2EB0" style="animation-delay:0.40s"/>
+<rect class="dr" x="72.2" y="198" width="64" height="13" rx="2.5" fill="#8B5CF6" style="animation-delay:0.45s"/>
+<rect class="dr" x="72.2" y="181" width="64" height="13" rx="2.5" fill="#8B5CF6" style="animation-delay:0.50s"/>
+<rect class="dr" x="72.2" y="164" width="64" height="13" rx="2.5" fill="#8B5CF6" style="animation-delay:0.55s"/>
+<rect class="dr" x="72.2" y="147" width="64" height="13" rx="2.5" fill="#C4B5FD" style="animation-delay:0.60s"/>
+<rect class="dr" x="72.2" y="130" width="64" height="13" rx="2.5" fill="#C4B5FD" style="animation-delay:0.65s"/>
+<text class="f" x="104.2" y="118" font-size="24" font-weight="800" text-anchor="middle" fill="#F4EFFB" style="animation-delay:0.90s">303</text>
+<text x="104.2" y="330" font-size="14" font-weight="700" text-anchor="middle" fill="#F4EFFB">contributions</text>
+<text x="104.2" y="350" font-size="12" text-anchor="middle" fill="#A497B8">last year</text>
+<rect class="dr" x="212.8" y="283" width="64" height="13" rx="2.5" fill="#3B1F6E" style="animation-delay:0.45s"/>
+<rect class="dr" x="212.8" y="266" width="64" height="13" rx="2.5" fill="#3B1F6E" style="animation-delay:0.50s"/>
+<rect class="dr" x="212.8" y="249" width="64" height="13" rx="2.5" fill="#5B2EB0" style="animation-delay:0.55s"/>
+<rect class="dr" x="212.8" y="232" width="64" height="13" rx="2.5" fill="#5B2EB0" style="animation-delay:0.60s"/>
+<rect class="dr" x="212.8" y="215" width="64" height="13" rx="2.5" fill="#8B5CF6" style="animation-delay:0.65s"/>
+<rect class="dr" x="212.8" y="198" width="64" height="13" rx="2.5" fill="#8B5CF6" style="animation-delay:0.70s"/>
+<rect class="dr" x="212.8" y="181" width="64" height="13" rx="2.5" fill="#C4B5FD" style="animation-delay:0.75s"/>
+<rect class="dr" x="212.8" y="164" width="64" height="13" rx="2.5" fill="#C4B5FD" style="animation-delay:0.80s"/>
+<text class="f" x="244.8" y="152" font-size="24" font-weight="800" text-anchor="middle" fill="#F4EFFB" style="animation-delay:1.05s">50</text>
+<text x="244.8" y="330" font-size="14" font-weight="700" text-anchor="middle" fill="#F4EFFB">repositories</text>
+<text x="244.8" y="350" font-size="12" text-anchor="middle" fill="#A497B8">public</text>
+<rect class="dr" x="353.2" y="283" width="64" height="13" rx="2.5" fill="#3B1F6E" style="animation-delay:0.70s"/>
+<rect class="dr" x="353.2" y="266" width="64" height="13" rx="2.5" fill="#3B1F6E" style="animation-delay:0.75s"/>
+<rect class="dr" x="353.2" y="249" width="64" height="13" rx="2.5" fill="#5B2EB0" style="animation-delay:0.80s"/>
+<rect class="dr" x="353.2" y="232" width="64" height="13" rx="2.5" fill="#5B2EB0" style="animation-delay:0.85s"/>
+<rect class="dr" x="353.2" y="215" width="64" height="13" rx="2.5" fill="#8B5CF6" style="animation-delay:0.90s"/>
+<rect class="dr" x="353.2" y="198" width="64" height="13" rx="2.5" fill="#8B5CF6" style="animation-delay:0.95s"/>
+<rect class="dr" x="353.2" y="181" width="64" height="13" rx="2.5" fill="#C4B5FD" style="animation-delay:1.00s"/>
+<rect class="dr" x="353.2" y="164" width="64" height="13" rx="2.5" fill="#C4B5FD" style="animation-delay:1.05s"/>
+<text class="f" x="385.2" y="152" font-size="24" font-weight="800" text-anchor="middle" fill="#F4EFFB" style="animation-delay:1.30s">66</text>
+<text x="385.2" y="330" font-size="14" font-weight="700" text-anchor="middle" fill="#F4EFFB">stars</text>
+<text x="385.2" y="350" font-size="12" text-anchor="middle" fill="#A497B8">on my repos</text>
+<rect class="dr" x="493.8" y="283" width="64" height="13" rx="2.5" fill="#3B1F6E" style="animation-delay:0.95s"/>
+<rect class="dr" x="493.8" y="266" width="64" height="13" rx="2.5" fill="#3B1F6E" style="animation-delay:1.00s"/>
+<rect class="dr" x="493.8" y="249" width="64" height="13" rx="2.5" fill="#5B2EB0" style="animation-delay:1.05s"/>
+<rect class="dr" x="493.8" y="232" width="64" height="13" rx="2.5" fill="#5B2EB0" style="animation-delay:1.10s"/>
+<rect class="dr" x="493.8" y="215" width="64" height="13" rx="2.5" fill="#8B5CF6" style="animation-delay:1.15s"/>
+<rect class="dr" x="493.8" y="198" width="64" height="13" rx="2.5" fill="#8B5CF6" style="animation-delay:1.20s"/>
+<rect class="dr" x="493.8" y="181" width="64" height="13" rx="2.5" fill="#C4B5FD" style="animation-delay:1.25s"/>
+<text class="f" x="525.8" y="169" font-size="24" font-weight="800" text-anchor="middle" fill="#F4EFFB" style="animation-delay:1.50s">28</text>
+<text x="525.8" y="330" font-size="14" font-weight="700" text-anchor="middle" fill="#F4EFFB">followers</text>
+<text x="525.8" y="350" font-size="12" text-anchor="middle" fill="#A497B8">on GitHub</text>
+</svg>

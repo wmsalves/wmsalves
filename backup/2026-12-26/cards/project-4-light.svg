@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 630 220" width="630" height="220" role="img" aria-label="Libook: Online library with real-time search, reviews and personal reading lists.">
+<style>
+text{font-family:'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace}
+.a{animation:pop 12s cubic-bezier(.2,.8,.2,1) infinite both;transform-box:fill-box;transform-origin:center}
+.f{animation:fade 12s ease infinite both}
+.fl{animation:flip 12s cubic-bezier(.2,.8,.2,1) infinite both;transform-box:fill-box;transform-origin:center}
+.dr{animation:drop 12s cubic-bezier(.3,1.4,.5,1) infinite both}
+@keyframes pop{0%{opacity:0;transform:scale(.2)}3%{opacity:1;transform:scale(1)}88%{opacity:1;transform:scale(1)}94%,100%{opacity:0;transform:scale(.2)}}
+@keyframes fade{0%{opacity:0}4%{opacity:1}88%{opacity:1}94%,100%{opacity:0}}
+@keyframes flip{0%{opacity:0;transform:scaleX(0)}4%{opacity:1;transform:scaleX(1)}88%{opacity:1;transform:scaleX(1)}94%,100%{opacity:0;transform:scaleX(0)}}
+@keyframes drop{0%{opacity:0;transform:translateY(-40px)}4%{opacity:1;transform:translateY(0)}88%{opacity:1;transform:translateY(0)}94%,100%{opacity:0;transform:translateY(0)}}
+
+@media (prefers-reduced-motion: reduce){.a,.f,.fl,.dr,.sw{animation:none!important;opacity:1!important}}
+</style>
+<rect x="1" y="1" width="628" height="218" rx="18" fill="#F7F3FC" stroke="#E2D6F3" stroke-width="2"/>
+<rect class="a" x="518" y="26" width="10" height="10" rx="2" fill="#ECE3F7" style="animation-delay:0.10s"/>
+<rect class="a" x="518" y="39" width="10" height="10" rx="2" fill="#7C3AED" style="animation-delay:0.13s"/>
+<rect class="a" x="518" y="52" width="10" height="10" rx="2" fill="#7C3AED" style="animation-delay:0.16s"/>
+<rect class="a" x="531" y="26" width="10" height="10" rx="2" fill="#ECE3F7" style="animation-delay:0.15s"/>
+<rect class="a" x="531" y="39" width="10" height="10" rx="2" fill="#D3BFF2" style="animation-delay:0.18s"/>
+<rect class="a" x="531" y="52" width="10" height="10" rx="2" fill="#7C3AED" style="animation-delay:0.21s"/>
+<rect class="a" x="544" y="26" width="10" height="10" rx="2" fill="#A98AE8" style="animation-delay:0.20s"/>
+<rect class="a" x="544" y="39" width="10" height="10" rx="2" fill="#4C1D95" style="animation-delay:0.23s"/>
+<rect class="a" x="544" y="52" width="10" height="10" rx="2" fill="#7C3AED" style="animation-delay:0.26s"/>
+<rect class="a" x="557" y="26" width="10" height="10" rx="2" fill="#ECE3F7" style="animation-delay:0.25s"/>
+<rect class="a" x="557" y="39" width="10" height="10" rx="2" fill="#7C3AED" style="animation-delay:0.28s"/>
+<rect class="a" x="557" y="52" width="10" height="10" rx="2" fill="#ECE3F7" style="animation-delay:0.31s"/>
+<rect class="a" x="570" y="26" width="10" height="10" rx="2" fill="#A98AE8" style="animation-delay:0.30s"/>
+<rect class="a" x="570" y="39" width="10" height="10" rx="2" fill="#D3BFF2" style="animation-delay:0.33s"/>
+<rect class="a" x="570" y="52" width="10" height="10" rx="2" fill="#7C3AED" style="animation-delay:0.36s"/>
+<rect class="a" x="583" y="26" width="10" height="10" rx="2" fill="#ECE3F7" style="animation-delay:0.35s"/>
+<rect class="a" x="583" y="39" width="10" height="10" rx="2" fill="#ECE3F7" style="animation-delay:0.38s"/>
+<rect class="a" x="583" y="52" width="10" height="10" rx="2" fill="#4C1D95" style="animation-delay:0.41s"/>
+<g class="f" style="animation-delay:0.20s"><rect x="34" y="34" width="14" height="14" rx="3" fill="#7C3AED"/><text x="58" y="48" font-size="15" fill="#6E5E85">wmsalves /</text><text x="34" y="86" font-size="27" font-weight="800" fill="#1A1029">Libook</text></g>
+<text class="f" x="34" y="120" font-size="15" fill="#6E5E85" style="animation-delay:0.35s">Online library with real-time search, reviews and</text>
+<text class="f" x="34" y="142" font-size="15" fill="#6E5E85" style="animation-delay:0.35s">personal reading lists.</text>
+<g class="f" style="animation-delay:0.50s"><circle cx="40" cy="181" r="6" fill="#7C3AED"/><text x="52" y="186" font-size="14" font-weight="700" fill="#1A1029">TypeScript</text></g>
+<g class="f" style="animation-delay:0.60s"><rect x="160.0" y="167" width="68" height="26" rx="13" fill="#EFE7FA" stroke="#E2D6F3"/><text x="194.0" y="185" font-size="13" text-anchor="middle" fill="#1A1029">NestJS</text></g>
+<g class="f" style="animation-delay:0.70s"><rect x="236.0" y="167" width="60" height="26" rx="13" fill="#EFE7FA" stroke="#E2D6F3"/><text x="266.0" y="185" font-size="13" text-anchor="middle" fill="#1A1029">React</text></g>
+<g class="f" style="animation-delay:0.80s"><rect x="304.0" y="167" width="108" height="26" rx="13" fill="#EFE7FA" stroke="#E2D6F3"/><text x="358.0" y="185" font-size="13" text-anchor="middle" fill="#1A1029">MeiliSearch</text></g>
+</svg>

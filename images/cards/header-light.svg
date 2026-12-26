@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 420" width="1280" height="420" role="img" aria-label="Infinity, Java back-end developer in Belo Horizonte, Brazil">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 420" width="1280" height="420" role="img" aria-label="Infinity, Java back-end developer in Belo Horizonte, Brazil, with a degree in Information Systems from PUC Minas">
 <style>
 text{font-family:'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace}
 .a{animation:pop 12s cubic-bezier(.2,.8,.2,1) infinite both;transform-box:fill-box;transform-origin:center}
@@ -2097,7 +2097,7 @@ text{font-family:'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mo
 <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><clipPath id="nc"><rect x="450" y="40" width="774" height="162"/></clipPath></defs>
 <g clip-path="url(#nc)"><rect class="sw" x="330" y="40" width="120" height="162" fill="url(#g)"/></g>
 <text class="f" x="450" y="248" font-size="25" font-weight="700" fill="#1A1029" style="animation-delay:1.60s">Java Back-end Developer</text>
-<g class="f" style="animation-delay:1.80s"><rect x="450" y="270" width="11" height="11" rx="2" fill="#7C3AED"/><text x="470" y="281" font-size="16" fill="#6E5E85">Belo Horizonte, MG · Brazil</text></g>
+<g class="f" style="animation-delay:1.80s"><rect x="450" y="270" width="11" height="11" rx="2" fill="#7C3AED"/><text x="470" y="281" font-size="16" fill="#6E5E85">Belo Horizonte, MG · Brazil · Information Systems, PUC Minas</text></g>
 <text class="f" x="450" y="320" font-size="17" fill="#1A1029" style="animation-delay:2.00s">I build REST APIs and RabbitMQ integrations with Java and Spring Boot,</text>
 <text class="f" x="450" y="344" font-size="17" fill="#1A1029" style="animation-delay:2.10s">plus the React screens on top of them. Currently at FENCOM.</text>
 <g class="fl" style="animation-delay:2.30s"><rect x="450.0" y="362" width="53.6" height="28" rx="6" fill="#EFE7FA" stroke="#E2D6F3" stroke-width="1.5"/><text x="476.8" y="381" font-size="13" font-weight="700" text-anchor="middle" fill="#1A1029">Java</text></g>

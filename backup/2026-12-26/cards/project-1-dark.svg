@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 630 220" width="630" height="220" role="img" aria-label="Salgadin: Personal finance web app with spending charts and daily summaries.">
+<style>
+text{font-family:'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace}
+.a{animation:pop 12s cubic-bezier(.2,.8,.2,1) infinite both;transform-box:fill-box;transform-origin:center}
+.f{animation:fade 12s ease infinite both}
+.fl{animation:flip 12s cubic-bezier(.2,.8,.2,1) infinite both;transform-box:fill-box;transform-origin:center}
+.dr{animation:drop 12s cubic-bezier(.3,1.4,.5,1) infinite both}
+@keyframes pop{0%{opacity:0;transform:scale(.2)}3%{opacity:1;transform:scale(1)}88%{opacity:1;transform:scale(1)}94%,100%{opacity:0;transform:scale(.2)}}
+@keyframes fade{0%{opacity:0}4%{opacity:1}88%{opacity:1}94%,100%{opacity:0}}
+@keyframes flip{0%{opacity:0;transform:scaleX(0)}4%{opacity:1;transform:scaleX(1)}88%{opacity:1;transform:scaleX(1)}94%,100%{opacity:0;transform:scaleX(0)}}
+@keyframes drop{0%{opacity:0;transform:translateY(-40px)}4%{opacity:1;transform:translateY(0)}88%{opacity:1;transform:translateY(0)}94%,100%{opacity:0;transform:translateY(0)}}
+
+@media (prefers-reduced-motion: reduce){.a,.f,.fl,.dr,.sw{animation:none!important;opacity:1!important}}
+</style>
+<rect x="1" y="1" width="628" height="218" rx="18" fill="#110B1A" stroke="#2A1F3D" stroke-width="2"/>
+<rect class="a" x="518" y="26" width="10" height="10" rx="2" fill="#5B2EB0" style="animation-delay:0.10s"/>
+<rect class="a" x="518" y="39" width="10" height="10" rx="2" fill="#5B2EB0" style="animation-delay:0.13s"/>
+<rect class="a" x="518" y="52" width="10" height="10" rx="2" fill="#1D1430" style="animation-delay:0.16s"/>
+<rect class="a" x="531" y="26" width="10" height="10" rx="2" fill="#3B1F6E" style="animation-delay:0.15s"/>
+<rect class="a" x="531" y="39" width="10" height="10" rx="2" fill="#8B5CF6" style="animation-delay:0.18s"/>
+<rect class="a" x="531" y="52" width="10" height="10" rx="2" fill="#5B2EB0" style="animation-delay:0.21s"/>
+<rect class="a" x="544" y="26" width="10" height="10" rx="2" fill="#5B2EB0" style="animation-delay:0.20s"/>
+<rect class="a" x="544" y="39" width="10" height="10" rx="2" fill="#3B1F6E" style="animation-delay:0.23s"/>
+<rect class="a" x="544" y="52" width="10" height="10" rx="2" fill="#5B2EB0" style="animation-delay:0.26s"/>
+<rect class="a" x="557" y="26" width="10" height="10" rx="2" fill="#3B1F6E" style="animation-delay:0.25s"/>
+<rect class="a" x="557" y="39" width="10" height="10" rx="2" fill="#8B5CF6" style="animation-delay:0.28s"/>
+<rect class="a" x="557" y="52" width="10" height="10" rx="2" fill="#1D1430" style="animation-delay:0.31s"/>
+<rect class="a" x="570" y="26" width="10" height="10" rx="2" fill="#8B5CF6" style="animation-delay:0.30s"/>
+<rect class="a" x="570" y="39" width="10" height="10" rx="2" fill="#1D1430" style="animation-delay:0.33s"/>
+<rect class="a" x="570" y="52" width="10" height="10" rx="2" fill="#3B1F6E" style="animation-delay:0.36s"/>
+<rect class="a" x="583" y="26" width="10" height="10" rx="2" fill="#1D1430" style="animation-delay:0.35s"/>
+<rect class="a" x="583" y="39" width="10" height="10" rx="2" fill="#1D1430" style="animation-delay:0.38s"/>
+<rect class="a" x="583" y="52" width="10" height="10" rx="2" fill="#8B5CF6" style="animation-delay:0.41s"/>
+<g class="f" style="animation-delay:0.20s"><rect x="34" y="34" width="14" height="14" rx="3" fill="#A78BFA"/><text x="58" y="48" font-size="15" fill="#A497B8">wmsalves /</text><text x="34" y="86" font-size="27" font-weight="800" fill="#F4EFFB">Salgadin</text></g>
+<text class="f" x="34" y="120" font-size="15" fill="#A497B8" style="animation-delay:0.35s">Personal finance web app with spending charts and</text>
+<text class="f" x="34" y="142" font-size="15" fill="#A497B8" style="animation-delay:0.35s">daily summaries.</text>
+<g class="f" style="animation-delay:0.50s"><circle cx="40" cy="181" r="6" fill="#A78BFA"/><text x="52" y="186" font-size="14" font-weight="700" fill="#F4EFFB">C#</text></g>
+<g class="f" style="animation-delay:0.60s"><rect x="91.2" y="167" width="60" height="26" rx="13" fill="#1A1226" stroke="#2A1F3D"/><text x="121.2" y="185" font-size="13" text-anchor="middle" fill="#F4EFFB">React</text></g>
+<g class="f" style="animation-delay:0.70s"><rect x="159.2" y="167" width="116" height="26" rx="13" fill="#1A1226" stroke="#2A1F3D"/><text x="217.2" y="185" font-size="13" text-anchor="middle" fill="#F4EFFB">ASP.NET Core</text></g>
+<g class="f" style="animation-delay:0.80s"><rect x="283.2" y="167" width="84" height="26" rx="13" fill="#1A1226" stroke="#2A1F3D"/><text x="325.2" y="185" font-size="13" text-anchor="middle" fill="#F4EFFB">Supabase</text></g>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 250" width="1280" height="250" role="img" aria-label="Now working on: Salgadin, a finance app, and RouteOps, delivery routes and tracking">
+<style>
+text{font-family:'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace}
+.a{animation:pop 12s cubic-bezier(.2,.8,.2,1) infinite both;transform-box:fill-box;transform-origin:center}
+.f{animation:fade 12s ease infinite both}
+.fl{animation:flip 12s cubic-bezier(.2,.8,.2,1) infinite both;transform-box:fill-box;transform-origin:center}
+.dr{animation:drop 12s cubic-bezier(.3,1.4,.5,1) infinite both}
+@keyframes pop{0%{opacity:0;transform:scale(.2)}3%{opacity:1;transform:scale(1)}88%{opacity:1;transform:scale(1)}94%,100%{opacity:0;transform:scale(.2)}}
+@keyframes fade{0%{opacity:0}4%{opacity:1}88%{opacity:1}94%,100%{opacity:0}}
+@keyframes flip{0%{opacity:0;transform:scaleX(0)}4%{opacity:1;transform:scaleX(1)}88%{opacity:1;transform:scaleX(1)}94%,100%{opacity:0;transform:scaleX(0)}}
+@keyframes drop{0%{opacity:0;transform:translateY(-40px)}4%{opacity:1;transform:translateY(0)}88%{opacity:1;transform:translateY(0)}94%,100%{opacity:0;transform:translateY(0)}}
+
+@media (prefers-reduced-motion: reduce){.a,.f,.fl,.dr,.sw{animation:none!important;opacity:1!important}}
+</style>
+<rect x="1" y="1" width="1278" height="248" rx="18" fill="#F7F3FC" stroke="#E2D6F3" stroke-width="2"/><rect x="40" y="40" width="12" height="12" rx="3" fill="#7C3AED"/><text x="62" y="52" font-size="19" font-weight="700" fill="#1A1029">now</text><text x="112" y="52" font-size="14" fill="#6E5E85">git status</text>
+<g class="f" style="animation-delay:0.35s"><text x="62" y="100" font-size="16" fill="#1A1029">On branch main</text></g>
+<g class="f" style="animation-delay:0.50s"><text x="62" y="128" font-size="16" fill="#6E5E85">Changes in progress:</text></g>
+<g class="f" style="animation-delay:0.65s"><text x="94" y="164" font-size="16" fill="#7C3AED">modified:</text></g>
+<g class="f" style="animation-delay:0.80s"><text x="204" y="164" font-size="16" fill="#7C3AED">salgadin</text></g>
+<g class="f" style="animation-delay:0.95s"><text x="380" y="164" font-size="16" fill="#6E5E85"># finance app: cards, goals, statement import</text></g>
+<g class="f" style="animation-delay:1.10s"><text x="94" y="192" font-size="16" fill="#7C3AED">modified:</text></g>
+<g class="f" style="animation-delay:1.25s"><text x="204" y="192" font-size="16" fill="#7C3AED">routeops</text></g>
+<g class="f" style="animation-delay:1.40s"><text x="380" y="192" font-size="16" fill="#6E5E85"># delivery routes and tracking</text></g>
+<g class="f" style="animation-delay:1.55s"><text x="62" y="224" font-size="16" fill="#6E5E85">next: grab a coffee, then commit</text></g>
+</svg>

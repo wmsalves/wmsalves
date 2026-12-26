@@ -2108,4 +2108,5 @@ text{font-family:'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mo
 <g class="fl" style="animation-delay:2.70s"><rect x="917.6" y="362" width="104.0" height="28" rx="6" fill="#1A1226" stroke="#2A1F3D" stroke-width="1.5"/><text x="969.6" y="381" font-size="13" font-weight="700" text-anchor="middle" fill="#F4EFFB">TypeScript</text></g>
 <g class="fl" style="animation-delay:2.78s"><rect x="1029.6" y="362" width="62.0" height="28" rx="6" fill="#1A1226" stroke="#2A1F3D" stroke-width="1.5"/><text x="1060.6" y="381" font-size="13" font-weight="700" text-anchor="middle" fill="#F4EFFB">React</text></g>
 <g class="fl" style="animation-delay:2.86s"><rect x="1099.6" y="362" width="70.4" height="28" rx="6" fill="#1A1226" stroke="#2A1F3D" stroke-width="1.5"/><text x="1134.8" y="381" font-size="13" font-weight="700" text-anchor="middle" fill="#F4EFFB">Docker</text></g>
+<g class="f" style="animation-delay:1.50s"><text x="450" y="218" font-size="16" fill="#A497B8"><tspan fill="#A78BFA" font-weight="700">$ </tspan>whoami</text></g>
 </svg>

@@ -38,4 +38,5 @@ text{font-family:'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mo
 <g class="f" style="animation-delay:0.60s"><rect x="158.4" y="167" width="68" height="26" rx="13" fill="#1A1226" stroke="#2A1F3D"/><text x="192.4" y="185" font-size="13" text-anchor="middle" fill="#F4EFFB">NestJS</text></g>
 <g class="f" style="animation-delay:0.70s"><rect x="234.4" y="167" width="60" height="26" rx="13" fill="#1A1226" stroke="#2A1F3D"/><text x="264.4" y="185" font-size="13" text-anchor="middle" fill="#F4EFFB">React</text></g>
 <g class="f" style="animation-delay:0.80s"><rect x="302.4" y="167" width="108" height="26" rx="13" fill="#1A1226" stroke="#2A1F3D"/><text x="356.4" y="185" font-size="13" text-anchor="middle" fill="#F4EFFB">MeiliSearch</text></g>
+<g class="f" style="animation-delay:0.30s"><rect x="156" y="32" width="64" height="22" rx="11" fill="#10261C" stroke="#1F6F4A"/><circle cx="170" cy="43" r="4.5" fill="#3FDA8B"/><text x="182" y="47" font-size="12" font-weight="700" fill="#3FDA8B">live</text></g>
 </svg>

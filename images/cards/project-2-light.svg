@@ -38,4 +38,5 @@ text{font-family:'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mo
 <g class="f" style="animation-delay:0.60s"><rect x="158.4" y="167" width="76" height="26" rx="13" fill="#EFE7FA" stroke="#E2D6F3"/><text x="196.4" y="185" font-size="13" text-anchor="middle" fill="#1A1029">Next.js</text></g>
 <g class="f" style="animation-delay:0.70s"><rect x="242.4" y="167" width="108" height="26" rx="13" fill="#EFE7FA" stroke="#E2D6F3"/><text x="296.4" y="185" font-size="13" text-anchor="middle" fill="#1A1029">Spring Boot</text></g>
 <g class="f" style="animation-delay:0.80s"><rect x="358.4" y="167" width="84" height="26" rx="13" fill="#EFE7FA" stroke="#E2D6F3"/><text x="400.4" y="185" font-size="13" text-anchor="middle" fill="#1A1029">Supabase</text></g>
+<g class="f" style="animation-delay:0.30s"><rect x="156" y="32" width="64" height="22" rx="11" fill="#E6F6EC" stroke="#9AD4B1"/><circle cx="170" cy="43" r="4.5" fill="#14764A"/><text x="182" y="47" font-size="12" font-weight="700" fill="#14764A">live</text></g>
 </svg>
